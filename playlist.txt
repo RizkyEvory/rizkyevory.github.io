@@ -1,140 +1,4 @@
 #EXTM3U
-# Validated by M4DI~UciH4 IPTV Validator
-#EXTINF:-1 tvg-name="ASEAN Championship Hyundai Cup 2026" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjV6SkSWroA9np0h0UhO-0pO-RAlG4UbrAdjJ0ZxSlZPl9iEfmVK9AZzNqfbWzSYNGEVL3ULjVDgBYmNS4vPpMGq_87ihkHG2Zxztuw8blf_PErE2WBhR7VdV9eF9tZ_A6ExnWFuiL-dAj1v8oLJZj0uT7Ek8XGejiZghDnMV-n3Fzq65I1PtLfwwLDxwYd/s320/logo-piala-aff-2026-1768381280444_169.png" group-title="Events" server="RCTI +" event-name="Cambodia vs Singapore" event-time="2026-07-24T19:00" event-duration="3",ASEAN Championship Hyundai Cup 2026 | 🔴 LIVE Cambodia vs Singapore (19:00 WIB - 24 Jul)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://timeshifting.rctiplus.id/live/eds/backup1/hft/backup1.m3u8|Referer=https://www.rctiplus.com/&User-Agent=Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-name="FIFA World Cup 2026" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhIcbmaPCqDj_1VkP7ovi3ERp8IIFohPlk-jo34Haul20KEMl2WDPUIDL7vPx7Qw0JS4mpXeOAhpUy_bYIp9rU-o3FV7dl2rhHbmbuMG5G_sl7QRfPUeGmJ9_-Fu10oWzr22dA2wjMoLn19twIPTgeH17GKPwZ-Q_egpQbGHXTIwC8zHSRJIKeRGIc9Pv/s320/FIFA-world-cup-2026-752x440.webp" group-title="Events" server="FOX" event-name="France vs England 3rd Place" event-time="2026-07-19T04:00" event-duration="3",FIFA World Cup 2026 | France vs England 3rd Place (04:00 WIB - 19 Jul)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0cc2f872759c96de70237e6fa6de03d0:a879b1d38ed002d4018bce96f9219b8d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/zpfs5hlgya/out/v1/84b1d591a23640178a8e8aa43c6e59a7/cenc.mpd
-#EXTINF:-1 tvg-name="FIFA World Cup 2026" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhIcbmaPCqDj_1VkP7ovi3ERp8IIFohPlk-jo34Haul20KEMl2WDPUIDL7vPx7Qw0JS4mpXeOAhpUy_bYIp9rU-o3FV7dl2rhHbmbuMG5G_sl7QRfPUeGmJ9_-Fu10oWzr22dA2wjMoLn19twIPTgeH17GKPwZ-Q_egpQbGHXTIwC8zHSRJIKeRGIc9Pv/s320/FIFA-world-cup-2026-752x440.webp" group-title="Events" server="TSN 1 HD" event-name="France vs England 3rd Place" event-time="2026-07-19T04:00" event-duration="3",FIFA World Cup 2026 | France vs England 3rd Place (04:00 WIB - 19 Jul)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/140.0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-#EXTINF:-1 tvg-name="UFC 329" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhzoAOSr9FWwFrQENWFRORMq2nQKYtAilTP9Usvx9h9xW1PbAXvmll_oyePgXrs9ZDZiQP53nJBBFYn9ZVAQQ-KeWfcoceHRTt_upv3f-8qJeys1eyU7xFU3ZFXrSjbuVCQlkDQAzw8TSjzuvf_pO1xQTWwymkd3GTcv93oUXVycCzCsT990IZVKqWc6VtM" group-title="Events" server="Paramount+ HD" event-name="McGregor vs Holloway" event-time="2026-07-12T08:00" event-duration="2",UFC 329 | McGregor vs Holloway (08:00 WIB - 12 Jul)
-#EXTVLCOPT:http-referrer=https://damitv.app/
-#EXTVLCOPT:http-origin=https://damitv.app
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://damitv.ahmadadityaberdikari.workers.dev/play/ufc-329.m3u8
-#EXTINF:-1 tvg-name="UFC 329" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhzoAOSr9FWwFrQENWFRORMq2nQKYtAilTP9Usvx9h9xW1PbAXvmll_oyePgXrs9ZDZiQP53nJBBFYn9ZVAQQ-KeWfcoceHRTt_upv3f-8qJeys1eyU7xFU3ZFXrSjbuVCQlkDQAzw8TSjzuvf_pO1xQTWwymkd3GTcv93oUXVycCzCsT990IZVKqWc6VtM" group-title="Events" server="Paramount+ Spain" event-name="McGregor vs Holloway" event-time="2026-07-12T08:00" event-duration="2",UFC 329 | McGregor vs Holloway (08:00 WIB - 12 Jul)
-#EXTVLCOPT:http-referrer=https://damitv.app/
-#EXTVLCOPT:http-origin=https://damitv.app
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://damitv.ahmadadityaberdikari.workers.dev/play/channel/ufc-329/spanish.m3u8
-#EXTINF:-1 tvg-name="rtv" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEho5a0CpnQDbZj7y3DSItc4-ty0IazbZL3QiBxMtZNWSpzPIHdQ2P5la-hTF7CXTgxaYj1SfGwggvHLzq5yicucWkW40KbxPxVgnEV4lOP7n1r3Y4kiSsx7cOwNXvKsf-eKbYW1gidbSnuFtt3lg1GAgtYcbRml76CrbpKu5WSwo-Fw6NKXWlLnfXsCaQQe" tvg-id="Rajawali TV" group-title="Indonesia" server="RTV" event-duration="4",rtv
-https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
-#EXTINF:-1 tvg-name="TVRI WORLD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiY1ch78nmR1T0NLuSUAv2N8SRRIyh-wLbyEn52ytF-tTzI7kFhZEa72oBtmJ2Hg8wWgFxO6hOSH0hLZpzDn0uBXrKWQo7BF3ptSI0hxBHWUNuLhscrkM0xhnKTyjU5Q_10s80sLDvshPk0EXyJ4ksvSldR9yCiIAhpqQe9d008MwXqL0gfy1iP2mk9GjMU" tvg-id="TVRIWorld.id" group-title="Indonesia",TVRI WORLD
-https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
-#EXTINF:-1 tvg-name="Garudatv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgk-nkSJCxJhW-jfXyDcJ70ObnAdIgPQMksWUIH-jQiWnzEz598HsQBjNuqVjII8bXls3kqefTET3hXkNonuxfXDRX2wz9QGXNeuhbjLj72lmHn_EBbiCODN8efT7CvVmKr4DlMukDT1fH2wDtCG_nez6ouF4HPy1UQ8cNRqoeugp0RJ8nqHLnzB1NVM4U9/s320/dc7d7072-39d4-4978-bc34-4e7654fe4469.jpg" group-title="Indonesia" server="Garudatv SD" event-duration="4",Garudatv
-https://hgmtv.com:2020/hls/garudatvlivestreaming/480p.m3u8
-#EXTINF:-1 tvg-name="Garudatv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgk-nkSJCxJhW-jfXyDcJ70ObnAdIgPQMksWUIH-jQiWnzEz598HsQBjNuqVjII8bXls3kqefTET3hXkNonuxfXDRX2wz9QGXNeuhbjLj72lmHn_EBbiCODN8efT7CvVmKr4DlMukDT1fH2wDtCG_nez6ouF4HPy1UQ8cNRqoeugp0RJ8nqHLnzB1NVM4U9/s320/dc7d7072-39d4-4978-bc34-4e7654fe4469.jpg" group-title="Indonesia" server="Garudatv HD" event-duration="4",Garudatv
-https://hgmtv.com:2020/hls/garudatvlivestreaming/1080p.m3u8
-#EXTINF:-1 tvg-name="MQTV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrcQF6VJ4TgXeQJz-9EfPxCO26orKVeau32UcmCXXgsylYopl9pjZ4ARYxLl3CTyz9QT-oxrUi53l6i0z4Xy4pj5jJukOuLAb_n5YgBOX6fL4NZBsAKs91PpgePOJ5HzKbkISzl7SiiLLB00LZEU63-k3n6mOYP48cw6BNNUDlbdev5UH4TkRwmF6uyfuO/s1600/1725266871207.jpg" group-title="Indonesia" event-duration="4",MQTV
-https://5bf7b725107e5.streamlock.net/mqtv/mqtv/chunklist_w1120365025.m3u8
-#EXTINF:-1 tvg-name="Mentari TV" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEg1J4WZGXMtCZYYDMb0_CjxIOIrdgNFUAIsfXVKIkateUaQlird7AvAqLrKj-pgK0ExcALFlLoDQtN4DVnvg5rd9jZVHSduXdAfMkm0EbFSLlEqQ1qe8HyBfFJWHM9aJyijLsxAjp8K2UcDFUy7nppDA6A246qJHFpMmP10jw3qHyXyqhgSVlag_NsD5QzY" group-title="Indonesia" event-duration="4",Mentari TV
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=340ff241ff754b038f07096e17104cdc:839bdf4f1523661ba61df2dc219878a3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 11; SHIELD Android TV Build/RQ1A.210105.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/114.0.5735.130 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/703a71abac3844748b1e68166242d4f3/index.mpd
-#EXTINF:-1 tvg-name="VTV" tvg-logo="https://i.pinimg.com/736x/08/c6/4f/08c64f160e7bf6aff13c7af781d441a4.jpg" group-title="Indonesia" event-duration="4",VTV
-#EXTVLCOPT:http-user-agent=YouTV/1.5.6-prod.release (Linux;Android 7.1.1) ExoPlayerLib/2.12.3
-https://flv.intechmedia.net/live/ch107.m3u8
-#EXTINF:-1 tvg-name="MOONBUG" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8_tKS_j1QU6ReTu-8FYTd5nZIYXBM_flaAFXCkhRUbA&s=10" group-title="Indonesia" event-duration="4",MOONBUG
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8b62ae389f0944d4a55daaad52de1f9d:ba145a1426491316010da87bfd69de05
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/198f7febb48c4c909d62977d88c195b0/index.mpd
-#EXTINF:-1 tvg-name="nick jr" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEhmUqjOL0faLUlW0eNDdPum0cyy8Z1gC-en-PlS_5mKFc_YXdy6lSX5C6OLo3fmFaFlUzD8jXtYOrHqe_fNx8J3HKxyvbv6sS9KP7KlS2ZpKKOeWyFgSgsDu27AkiBD4Y6cNBqMywCBiGkmR8wsy0C8Nz9MkUbToQzCuYcgmLW56iUVeBolm5vM-R4Bb87N" group-title="Indonesia" event-duration="4",nick jr
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c1d5f77cd96049f78b6b253540b31722:ba8d0801fe81187d35633e1d3b3855d5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/27163af9499b4bcca2da96677b158efe/index.mpd
-#EXTINF:-1 tvg-name="Bein Sport 1 ID" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiPHDAhgd9rpjPFen5_SvPdnNShC9BKl55tjWNYgwuTzAMPgTgTWqmNiKy1afz0c12Mo44qc_kQOZxgrv0V3tywa4CWFd_oHz0P32u_rmVNTlNgcKUyUMw2upB_sldX77LVkwK2mDoVxtwFd_GMbNWB-Qm2SXhci8OHQ2V_oXM_rR6LXB5V_xvXwmpcaRfM" group-title="Sports" event-duration="4",Bein Sport 1 ID
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ae6a430c1b8420ea280e317143d8d3a:142473ee925db0db0083c74a178c8298
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
-#EXTINF:-1 tvg-name="Bein Sport 2 ID" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiGR1Han2Wd1aE83KpRbjuQhQf4FlPzV02idFYmRL0d6vxr1lkeoPkLSZE1XJ-1saNvVWPj7tUgBqORujMe2Fsz0jHUP55BUgdLedt1gd60fHkgQRs9GG0PWhjll3Emem070iga5TQoOa5018hXQbLp9e5RLKM4xvy9qSXFr4MKXFqTDV_OxhkK22pHbMK9" group-title="Sports" event-duration="4",Bein Sport 2 ID
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3d756d566ca94e6499518ffb1474d5d0:dbe4ad6803e74739b8f954d23cc58e7b
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
-#EXTINF:-1 tvg-name="Bein Sport 3 ID" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgL6Ym1dInMftbJvZMJw82plbSCAr-6QMpsp55LqFjb4BAS3DhrzFE1ujRtcsyP7KiByD5EahtW8BgVnMMNQeCF-s_-DbmAGDhyJQawd9d14NWXoso1y4UFBLylGyZQZk2N9hqaE2-jhYuMXmmGCIbvURiWbvnZxG7vEK6BCcVqXssvGyfXRlRqMvs0tMEz" group-title="Sports" event-duration="4",Bein Sport 3 ID
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=344d320ca45641a88cf002db351ed9a4:246cc6ee7ab235cb824ed3b904b7040b
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/index.mpd
-#EXTINF:-1 tvg-name="UFC" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRAum8Awb-3wDeyoorWXTVOs6DSg0RoW5WCheaFb2zKK7tlrUHskUc8DltCnu0KgRqMRWGftQgfbAEZDBZZDwyubaNl747oEYmW2SqBdaDITBY0hhkSQN8j1N0vN0uqjPMIml6a6mGDCvSh5TQm7-lbCHFA5I_FE8d4OSrFclukWp41dxQRiti4UicO9ia/s320/09f8507b-e5bd-400f-8363-8c3b83e82138_RETINA_PORTRAIT_16_9.jpg" group-title="Sports" server="UFC SD" event-duration="4",UFC
-https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-name="HBO BOXING" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEi_sa8AJyJ-zDCNz4hYh1qE_QSZ45i48SJtMA3EuBRWsopaqSYuusaezl56hpnj_pbSTyRkh7mL6lZwRGQ5YylQcu_wDY3QT0WIlzgz5mKEIVd7qNmXLWvzfNzIHvBdXKfIT3MgxnoHDeM3zDP__2yQTRnxbf_TaJxEQdoA3d87qHJmdXpYT50B_7d7-RQV" group-title="Sports" event-duration="4",HBO BOXING
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a4b2fe10c9d62d32220e8ea2dceda6f9:e6e1173c892f7fbd60a37a76a78935cb
-https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cmtyd9kpfe/out/v1/813bba04214e4f4dab57f0129365635a/cenc.mpd
-#EXTINF:-1 tvg-name="MONO 29" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGxwkheSsw7u1MTQFgAIh-NTMj_uP3QDBLAYT3B36Tu8KzCHJpUl7xlMwueb5kXuDKWcPYjUzUupnykAv5NUdo4uax_Gcrq9-5x07mnNXXLfGgo10hDY8zFT8x0-4h5K6E38ewyWTwBpw2MupKji4-I1kVrGVqbDxUCWFKuGMOhCA7U5nUwx7otHTii0Jo/s320/images.png" group-title="Sports" event-duration="4",MONO 29
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
-#EXTINF:-1 tvg-name="Classic Mr.Bean" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLhyDNNFNP5uy3_Q3OUZgV-6akIsgFDcvSOLcmh9Zn7y1y95qHgF8dogDMHL3bYgy8cnL0Ma8jLXA3-F_XQWb-N2tl3nqWvEUdIubprd360WKsDVkgy2hrZ9q-9xfQ4ytKLV41dTueKxRBMILlhVYqkg0hRVwAeNXJjmv0arSEDa9DNxXAwmJccGEPStKr/s320/ClassicMrBean3.webp" group-title="Blockbuster" event-duration="4",Classic Mr.Bean
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-name="Mr. Bean Animation" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8bwm9vA9-V7G4pazGuFBVDFPCiyzMXxAWW97qKPIGnwxG7rm90QkPnnZGo_a4k3kY8p2MfDO4an0bYIR4XusplY5h3olXhXE61XPclkHQuwehzsLlvvRZ71SZ_XoKLNdpbu5QC1CYMOIJbdLjg7OSJU3FR_r82xuljzZJzx8XGj1y7M4Z4Q4NCpQUyDwh/s320/CPwDEJ0COgUxLjEuOQ==.webp" group-title="Blockbuster" event-duration="4",Mr. Bean Animation
-https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
-#EXTINF:-1 tvg-name="GALAXY PREMIUM" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidIlrkeVq21Gv0hoL3KKREGZ4CS9RZskaqtGZaUt2v67GohfC558Hf-wR3RvnUXg-NMEJaWfV__9RFv-xbGNitPJkDPrS8rRlaea4W1oexFUKuTdDES4WJiSWmIyBlQW1N0CcHDUnqaa_UmfBmG-gDjm2DFgaPuK0SNUiQXZVkJL7xQhhcYNy8gfnYCMjg/s1600/channel_12.png" group-title="Blockbuster" event-duration="4",GALAXY PREMIUM
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0d9539db24004da9ac36ea49a09e255c:30304533b5008ad7f33c25f225506bc0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/45c0752c6b6b4397b80243ac9fed96fd/index.mpd
-#EXTINF:-1 tvg-name="STUDIO UNIVERSAL" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjojiHW4snc26FUMCBlyXO7Xxg-ZOFNPh34ZWwDRRQL4Ohwmcee9nMFmsb1IWXnantvgpWVDpxf_l8vuQDyRelezs2jeIRDZslt-YIv9YRu9Z8J1-upOxvQA4l0nnSw7LKYd_E5wswAlwg4/s1600/Universal-Studio_Logo.jpg" group-title="Blockbuster",STUDIO UNIVERSAL
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b4a7b3289eff493d8700becf2e2a1157:bfbcfcb8137dd565a7f4b5ce7800c1f0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://visionplus.id
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/dc63bd198bc44193b570e0567ff5b22c/index.mpd
-#EXTINF:-1 tvg-name="BBC Earth" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR87LQ2Gmmk5ENVaEXSLSzHnl0DKOX4FBCJ8ZYl-uD3Mg&s=10" group-title="Knowledge" event-duration="4",BBC Earth
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5709bc59805c4f23b000306efea48438:1772cf06c2f5dd3980a3245cd31fd356
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
-https://d84q7nw4qf3j3.cloudfront.net/out/v1/4e5b2a283adf462c8b6b55b2ef059fac/index.mpd
-#EXTINF:-1 tvg-name="INWILD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEg7zjHASYS0EltWTFswnooF7SwbDZrIKjpBdgq-WQHWP-c1iPXYJ9fOQozLj33-fj0cXOPSIDMITICgOZjQejEu333xmW2LgWL3lP7N-DFTyfcJsMgit3g0sPM-IbgFDl5Q7GF7I1c55QMCL3MYHLAeFmLIUCmaDuggfWnBLJlvvVKysjAMtK-MgV3KkN9Y" group-title="Knowledge" event-duration="4",INWILD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
-https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-name="Discovery asia" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEil-vpxCrLM1o_Y6Sm9gRLam2qNRjn1lzPk0nHitvR3bPyYAF6Czq6VdZA-onPQTLUHOl8vaIFBWco8ibLc3nOUdH5VfcbeWANEj8whSDTazRbxj8nnqNh5HcUZQHgr_BO1jVUZmRvvnywsimP2u1INeFroIunT1oSILTfCKUqfyQtbSjc0-hHvijvwHgM1" group-title="Knowledge" event-duration="4",Discovery asia
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=934907b134be3963a6263a453846924c:788e2835fb98568aed2f47bbdc091515
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dscasia.smil/manifest.mpd
-#EXTINF:-1 tvg-name="CGTN Documentary" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNG9oQmgtRBjW1Gd08pXL94iDS-J1wumFiQn2kgRkbAA&s=10" group-title="Knowledge" event-duration="4",CGTN Documentary
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-http://cdn.nng.cloudns.us/live/m3u8/knl/0d3dbf8c78f1fb7.m3u8
-#EXTINF:-1 tvg-name="Cooking tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTZ8HWtGO7gahs7hRSpQLeLoVBmvByP-JRDk0dkJhLusyDw90Rf20kfRK8p5eBS1FKl_wx325N3BW5z4_e3OAOqu8he1WcFFjGqJOVZy-G1pF_m6YLkbVJKxzSwEjDRqjFm_Tb30i9469O-6KpkJkVJUZjWV31PVu4WmUxycZ6nNIRCndLElzMnbafGwCz/s320/59c031b0-2a00-4580-a2e5-b22633993b18.jpg" group-title="Knowledge" event-duration="4",Cooking tv
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash-cbcs
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1d37f079910b49f08b40deb547514c76:c4ead9b8ce1242a38bbb08eba5d2af4a
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://iontrvcdn01-cyber1.transvision.co.id/ion26/riutx01-7f0f6ca237db1b31cb48a7ec1067ae6c/dash/Q29va2luZyBUVg/manifest.mpd
 #EXTINF:-1 tvg-id="RCTI.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/RCTI.png",RCTI (R+)
 #EXTGRP:Indonesia Channels
 #EXTVLCOPT:http-user-agent=android-R+
@@ -388,6 +252,16 @@ https://dsgtq5sngxkde.cloudfront.net/hanacaraka/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
 https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/330-aW5zZXJ0LWNoLXNjdGUzNQ/live.mpd
+#EXTINF:-1 tvg-id="EatNGo.id@SD" group-title="Indonesian Entertainment & Movies" tvg-logo="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2c888072-873a-4b67-b104-27f7ee5caa63.png",Eat N Go (V+)
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
+https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/208-ZWF0bmdvLXNjdGUzNQ/eat-go/live.mpd
+#EXTINF:-1 tvg-id="BioskopIndonesia.id@SD" group-title="Indonesian Entertainment & Movies" tvg-logo="https://www.transvision.co.id/img/channel/bioskop_ind.png",Bioskop Indonesia (Cubmu)
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
+https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/230-Ymlvc2tvcC1pbmRvbmVzaWEtc2N0ZTM1/bioskop-indonesia/live.mpd
 #EXTINF:-1 tvg-id="KidsTV.id" tvg-logo="https://object-streamo.emonaja.com/img/kidstv.png",Kids TV (V+)
 #EXTGRP:Kids Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -666,6 +540,3 @@ http://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8
 #EXTGRP:RELIGION
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 http://op-flashcon-digdayahd-1.dens.tv/h/h15/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/windozalmi/Galery-Saya/refs/heads/Playlist/KIRIM%20KOPI%20ADMIN.png",TRAKTIR AKU DONG
-#EXTGRP:Windo Zalmi
-https://github.com/windozalmi/Galery-Saya/raw/refs/heads/Playlist/TRAKTIR%20AKU%20DONG.mp4
