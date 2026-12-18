@@ -3649,7 +3649,7 @@ https://astatv.karaa.web.id/api/s/5482.m3u8
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8
 #EXTINF:-1 tvg-id="GTV.id@SD" tvg-logo="https://thumbor.prod.vidiocdn.com/6uEQ8IC06gH6XiMTVHtlRr1HAOE=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/778/810229.png" group-title="Indonesia Channels",Global TV (RCTI+)
-https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
+https://poclive.rctiplus.id/gtv-sdi-avc1_100000=2-mp4a_96000=1.m3u8
 #EXTINF:-1 tvg-id="GTV.id" tvg-name="GTV" group-title="Indonesia Channels",GTV
 https://astatv.karaa.web.id/api/s/10.m3u8
 #EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=zSoStRezRvC9nrOxWvqHfBhJ_Zyeva_7-HoIN8GVedJlJVAR1FDKECUTGj4xcPd5V54prrACCR6A5pIBNLE8fOKLFI9ZaJvy0GI4oqEY_7kx9ABv4wc2mMrjk_lzV52UllC_zhkHOrOg9R1-AaQInOjt_5NCipEXw8d8_dENPY7dAaV7s4JkouTS1-g7yW6kFrqtZfBJ0f0tzwe-XJMPF8saF3mzYkCn0Q849R6Pdkc" group-title="Indonesia Channels",HBO
